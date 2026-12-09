@@ -4,7 +4,7 @@ I used Codex to plan the work, build the manual tracker, add free-text import, a
 
 **Biggest time saver.** I asked Codex to turn the provider response into an editable draft, reuse the action form’s validation on Save, and keep the dashboard unchanged until then. It wired the server route, form, and mocked tests in one pass. The browser check confirmed that extraction left the dashboard alone and that editing and saving the draft updated the totals. I didn’t time the savings.
 
-**A correction I made.** I compared the sample paragraph with the expected output. “By 2027” gives a deadline and leaves the actual start year open. I kept 2027 for the supplied LED example with a visible review note, and required explicit start-year evidence for other imports.
+**A design decision I clarified.** The LED paragraph gives a deadline, but the brief expects 2027 as the start year. I specified that the supplied example should prefill 2027 with a review note and that other imports should require explicit start-year evidence.
 
 **Stack and dependencies.** Next.js let the UI and server-side import share one project. Strict TypeScript kept action fields and allowed values explicit. Plain CSS and npm were enough for the prototype. Big.js kept the target threshold exact for decimal estimates. The import uses native `fetch` with one provider, and Node’s test runner covers the core logic without a separate test framework.
 
